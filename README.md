@@ -13,3 +13,6 @@ Fin del programa...
 Número: 3
 Error: El número 3 es impar
 Fin del programa...
+
+![alt text](image.png)
+![alt text](image-1.png)
